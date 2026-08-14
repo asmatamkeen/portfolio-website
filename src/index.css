@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- CUSTOM THEME COLORS --- */
+  --color-lavender-100: #f4f0fa;
+  --color-lavender-200: #e6e6fa;           /* True Lavender */
+  --color-lavender-300: #d0c0e5;
+  --color-lavender-400: #b99bd0;
+  --color-lavender-500: #a275bb;
+  --color-lavender-600: #8b50a6;
+
+  --color-primary-lavender: var(--color-lavender-300);
+  --color-accent-ivory: #ffe4e6;           /* Rose pink accent */
+  --color-light-bg: #fff1f2;               /* Rose pink background */
+  --color-light-card: #ffe4e6;             /* Deeper rose pink card */
+
+  /* --- ANIMATIONS --- */
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* Updated background to a clean white */
+  background-color: var(--color-light-bg);
+  color: #334155; /* slate-700 */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* --- AOS BADGE DROP ANIMATIONS --- */
+[data-aos="drop-bounce"] {
+  opacity: 0;
+}
+[data-aos="drop-bounce"].aos-animate {
+  animation: dropBounce 1.2s cubic-bezier(0.28, 0.84, 0.42, 1) forwards;
+}
+
+@keyframes dropBounce {
+  0% { transform: translateY(-300px); opacity: 0; }
+  50% { transform: translateY(0); opacity: 1; }
+  65% { transform: translateY(-40px); opacity: 1; }
+  80% { transform: translateY(0); opacity: 1; }
+  90% { transform: translateY(-15px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
