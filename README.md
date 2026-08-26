@@ -7,11 +7,14 @@
 
 A high-performance, cinematic personal portfolio built with React 19, Vite, Tailwind CSS v4, Framer Motion, and AOS. Designed to highlight core computer science projects, algorithmic problem-solving capabilities, technical leadership, and verified credentials.
 
+**🔗 Live Site:** [portfolio-website-uv97.vercel.app](https://portfolio-website-uv97.vercel.app/)
+
 ---
 
 ## 🌟 Features & Highlights
 
 - **Interactive Cinematic Hero**: Video background with custom "Play Reel" controls and floating social navigation.
+- **Custom Cursor**: A lavender-glow dot with a twinkling stardust particle trail that replaces the default browser cursor on desktop.
 - **Lanyard ID Badge Section**: Custom CSS drop-and-bounce animation showcasing core tech stack icons (Python, Java, C/C++, SQL, OpenCV).
 - **Scroll-Driven Process Path**: Animated SVG dashed line path powered by Framer Motion `useScroll` + `useSpring` with dynamic card highlighting.
 - **Featured Projects Grid**: Highlighted cards with tech tags, live demo buttons, and GitHub repository links (Score Ranker, AI OMR Sheet Corrector, SkinSync Database, Secure C Login, Currency Converter).
@@ -35,7 +38,7 @@ A high-performance, cinematic personal portfolio built with React 19, Vite, Tail
 ## 📁 Folder Structure
 
 ```text
-Portfolio/
+portfolio-website/
 ├── public/
 │   ├── Asma Resume.pdf       # Primary resume PDF
 │   ├── Certificates.pdf      # Verified certifications PDF
@@ -47,6 +50,7 @@ Portfolio/
 │   │   └── hero video/       # Background MP4 video asset
 │   ├── components/           # Modular UI section components
 │   │   ├── Preloader.jsx
+│   │   ├── CustomCursor.jsx
 │   │   ├── Navbar.jsx
 │   │   ├── Hero.jsx
 │   │   ├── About.jsx
@@ -78,8 +82,8 @@ Make sure you have [Node.js](https://nodejs.org/) (v18+ recommended) installed.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/asmatamkeen/Portfolio.git
-cd Portfolio
+git clone https://github.com/asmatamkeen/portfolio-website.git
+cd portfolio-website
 ```
 
 ### 2. Install dependencies
