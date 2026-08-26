@@ -20,7 +20,7 @@ const ProjectCard = ({ project, aosDelay }) => {
     <div 
       data-aos="fade-up"
       data-aos-delay={aosDelay}
-      className="relative rounded-2xl p-[1px] group transition-all duration-500 bg-gradient-to-br from-lavender-200/50 via-white/10 to-lavender-200/30 hover:from-lavender-200 hover:via-lavender-200/30 hover:to-lavender-200/60"
+      className="relative rounded-2xl p-[1px] group transition-all duration-500 bg-gradient-to-br from-lavender-200/50 via-white/10 to-lavender-200/30 hover:from-lavender-200 hover:via-lavender-200/30 hover:to-lavender-200/60 hover:scale-[1.02] hover:shadow-[0_15px_40px_rgba(0,0,0,0.3)]"
     >
       <div className="rounded-2xl p-6 md:p-8 h-full backdrop-blur-md transition-all duration-500 bg-rose-100/95 group-hover:bg-rose-100/90">
         {/* Badge */}
@@ -32,7 +32,7 @@ const ProjectCard = ({ project, aosDelay }) => {
 
         {/* Number + Title */}
         <div className="flex items-baseline gap-4 mb-4">
-          <span className="text-5xl font-black text-slate-800/10 font-serif italic">{project.number}</span>
+          <span className="text-5xl font-black text-slate-800/10 font-serif italic group-hover:scale-110 group-hover:text-slate-800/20 transition-all duration-300 inline-block">{project.number}</span>
           <h3 className="text-2xl md:text-3xl font-black text-slate-800 tracking-tight">{project.title}</h3>
         </div>
 
