@@ -33,7 +33,7 @@ export const heroContent = {
   ctaPrimary: { text: "Explore Skills", href: "#skills" },
   ctaSecondary: {
     text: "Contact Me",
-    href: "mailto:tamkeenasma06@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Asma,%0D%0A%0D%0AI came across your portfolio and would like to connect.%0D%0A%0D%0ABest Regards,",
+    href: "#contact",
   },
   ctaResume: { text: "Download Resume", href: "/Asma Resume.pdf" },
 };
