@@ -1,4 +1,5 @@
 import React from 'react'
+import CustomCursor from './components/CustomCursor'
 import Preloader from './components/Preloader'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
@@ -17,6 +18,7 @@ import Footer from './components/Footer'
 function App() {
   return (
     <>
+      <CustomCursor />
       <Preloader />
       <Navbar />
       <Hero />

@@ -116,7 +116,7 @@ const Hero = () => {
             data-aos="fade-up"
             className="text-white drop-shadow-lg text-3xl md:text-5xl font-bold mb-4 tracking-tight"
           >
-            {heroContent.greeting}, <br /> <span className="text-transparent [-webkit-text-stroke:1.5px_black]">{heroContent.titleHighlight}</span>
+            {heroContent.greeting}, <br /> <span className="text-[#d0c0e5] drop-shadow-lg">{heroContent.titleHighlight}</span>
           </h1>
 
           {/* Subheading */}
